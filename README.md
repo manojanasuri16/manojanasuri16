@@ -68,7 +68,7 @@ Azure AI Foundry, Azure AI Search, Docker and GitHub Actions.
 ### <a href="https://github.com/RetroSym"><img src="https://github.com/RetroSym.png?size=48" width="26" height="26" align="absmiddle" alt=""></a> [RetroSym](https://github.com/RetroSym) and [RetroArchive](https://retrosym.github.io/RetroArchive/)
 Native C++ and Python apps for old Nokia phones: YouTube and music clients and folder sync for the 808, Telegram for the N79, and a Linux build toolchain. 30 public repos for the Nokia 808, N79 and N82.
 
-[RetroArchive](https://retrosym.github.io/RetroArchive/) is where they are downloaded: a retro-styled catalogue of Symbian and Java ME apps, games, SDKs and install guides, with a filter by phone. Built with Astro.
+[RetroArchive](https://retrosym.github.io/RetroArchive/) is where they are downloaded: a retro-styled catalogue of Symbian apps, games, SDKs and install guides, with a filter by phone. Built with Astro.
 
 </td>
 </tr>
