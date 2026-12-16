@@ -6,7 +6,8 @@
 
 **3+ years building Generative AI, RAG and agentic systems at [Bosch Global Software Technologies](https://www.bosch-softwaretechnologies.com/en/), Bengaluru.**
 <br>
-Outside work, I build private, offline-first Android apps, and bring classic Symbian and Java phones back to life with new apps at <a href="https://github.com/RetroSym"><img src="https://github.com/RetroSym.png?size=40" width="20" height="20" align="absmiddle" alt=""></a> [RetroSym](https://github.com/RetroSym), downloadable from [RetroArchive](https://retrosym.github.io/RetroArchive/).
+Outside work, I build private, offline-first Android apps,<br>
+and bring classic Symbian and Java phones back to life with new apps at <a href="https://github.com/RetroSym"><img src="https://github.com/RetroSym.png?size=40" width="20" height="20" align="absmiddle" alt=""></a> [RetroSym](https://github.com/RetroSym), downloadable from [RetroArchive](https://retrosym.github.io/RetroArchive/).
 
 <br>
 
@@ -79,8 +80,6 @@ AppDrop is my personal app store: a Next.js 16 and SQLite/Drizzle app that publi
 </tr>
 </table>
 
-<a href="https://github.com/RetroSym"><img src="assets/retrosym.svg" alt="RetroSym: native apps and tools for Symbian phones" width="100%"></a>
-
 <br>
 
 ## Tech stack
@@ -92,7 +91,7 @@ AppDrop is my personal app store: a Next.js 16 and SQLite/Drizzle app that publi
 ![Azure](https://img.shields.io/badge/Azure%20AI-0078D4?style=flat&logo=microsoftazure&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat&logo=neo4j&logoColor=white) ![Weaviate](https://img.shields.io/badge/Weaviate-00B4A0?style=flat&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 **Web & Tools**<br>
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 
 <br>
 
