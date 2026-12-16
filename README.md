@@ -63,22 +63,22 @@ Azure AI Foundry, Azure AI Search, Docker and GitHub Actions.
 
 <table>
 <tr>
-<td valign="top">
+<td width="33%" valign="top">
 
-### <a href="https://github.com/RetroSym"><img src="https://github.com/RetroSym.png?size=48" width="26" height="26" align="absmiddle" alt=""></a> [RetroSym](https://github.com/RetroSym) and [RetroArchive](https://retrosym.github.io/RetroArchive/)
+### <a href="https://github.com/RetroSym"><img src="https://github.com/RetroSym.png?size=48" width="22" height="22" align="absmiddle" alt=""></a> [RetroSym](https://github.com/RetroSym)
 Native C++ and Python apps and tools for old Nokia Symbian phones.
 
-[RetroArchive](https://retrosym.github.io/RetroArchive/) is where you download them: a retro-styled catalogue of Symbian apps, games, SDKs and install guides, with a filter by phone. Built with Astro.
+</td>
+<td width="33%" valign="top">
+
+### [RetroArchive](https://retrosym.github.io/RetroArchive/)
+A retro-styled catalogue of Symbian apps, games, SDKs and install guides, with a filter by phone. Built with Astro.
 
 </td>
-</tr>
-<tr>
-<td valign="top">
+<td width="33%" valign="top">
 
-### Android apps and [AppDrop](https://appdrop-store.vercel.app)
-Offline-first Android apps: [Nudge](https://github.com/manojanasuri16/Nudge) (reminders), [Daymark](https://github.com/manojanasuri16/Daymark) (habits), [Bloom](https://github.com/manojanasuri16/Bloom) (cycle tracker), [Tally](https://github.com/manojanasuri16/Tally) (family finance), [Recal](https://github.com/manojanasuri16/Recal) (missed-call notes), [WABox](https://github.com/manojanasuri16/WABox) (statuses) and [Vault](https://github.com/manojanasuri16/Vault) (documents).
-
-AppDrop is my personal app store: a Next.js 16 and SQLite/Drizzle app that publishes Android APKs (via GitHub Releases) and web apps in one installable PWA, with in-app update checks, push notifications, feedback, beta invites and download insights.
+### [AppDrop](https://appdrop-store.vercel.app)
+My own app store: it publishes my Android APKs and web apps in one installable web app, with update checks.
 
 </td>
 </tr>
