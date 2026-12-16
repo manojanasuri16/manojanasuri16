@@ -63,16 +63,22 @@ Azure AI Foundry, Azure AI Search, Docker and GitHub Actions.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
-### [AppDrop](https://appdrop-store.vercel.app)
-My personal app store. A Next.js 16 and SQLite/Drizzle app that publishes Android APKs (via GitHub Releases) and web apps in one installable PWA, with in-app update checks, push notifications, feedback, beta invites and download insights.
+### <a href="https://github.com/RetroSym"><img src="https://github.com/RetroSym.png?size=48" width="26" height="26" align="absmiddle" alt=""></a> [RetroSym](https://github.com/RetroSym) and [RetroArchive](https://retrosym.github.io/RetroArchive/)
+Native C++ and Python apps for old Nokia phones: YouTube and music clients and folder sync for the 808, Telegram for the N79, and a Linux build toolchain. 30 public repos for the Nokia 808, N79 and N82.
+
+[RetroArchive](https://retrosym.github.io/RetroArchive/) is where they are downloaded: a retro-styled catalogue of Symbian and Java ME apps, games, SDKs and install guides, with a filter by phone. Built with Astro.
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td valign="top">
 
-### [RetroArchive](https://retrosym.github.io/RetroArchive/)
-A retro-styled archive of old phone software: Symbian and Java ME apps, games, SDKs and install guides, with a light version for the phone's own browser. Built with Astro and hosted on GitHub Pages.
+### Android apps and [AppDrop](https://appdrop-store.vercel.app)
+Offline-first Android apps: [Nudge](https://github.com/manojanasuri16/Nudge) (reminders), [Daymark](https://github.com/manojanasuri16/Daymark) (habits), [Bloom](https://github.com/manojanasuri16/Bloom) (cycle tracker), [Tally](https://github.com/manojanasuri16/Tally) (family finance), [Recal](https://github.com/manojanasuri16/Recal) (missed-call notes), [WABox](https://github.com/manojanasuri16/WABox) (statuses) and [Vault](https://github.com/manojanasuri16/Vault) (documents).
+
+AppDrop is my personal app store: a Next.js 16 and SQLite/Drizzle app that publishes Android APKs (via GitHub Releases) and web apps in one installable PWA, with in-app update checks, push notifications, feedback, beta invites and download insights.
 
 </td>
 </tr>
