@@ -6,7 +6,7 @@
 
 **3+ years building Generative AI, RAG and agentic systems at [Bosch Global Software Technologies](https://www.bosch-softwaretechnologies.com/en/), Bengaluru.**
 <br>
-Outside work, I build and ship private, offline-first Android apps, and bring classic Symbian and Java phones back to life with [RetroArchive](https://retrosym.github.io/RetroArchive/).
+Outside work, I build and ship private, offline-first Android apps, and bring classic Symbian and Java phones back to life with the [RetroSym](https://github.com/RetroSym) organisation and [RetroArchive](https://retrosym.github.io/RetroArchive/).
 
 <br>
 
@@ -68,6 +68,8 @@ My personal app store. A Next.js 16 and SQLite/Drizzle app that publishes Androi
 
 ### [RetroArchive](https://retrosym.github.io/RetroArchive/)
 A retro-styled archive of old phone software: Symbian and Java ME apps, games, SDKs and install guides, with a light version for the phone's own browser. Built with Astro and hosted on GitHub Pages.
+
+The apps and tools themselves live in the [RetroSym](https://github.com/RetroSym) GitHub organisation: YouTube and music clients for the Nokia 808, two-way folder sync, Telegram for the N79 and a Linux toolchain for building S60 apps.
 
 </td>
 </tr>
