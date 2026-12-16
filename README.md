@@ -6,8 +6,12 @@
 
 **3+ years building Generative AI, RAG and agentic systems at [Bosch Global Software Technologies](https://www.bosch-softwaretechnologies.com/en/), Bengaluru.**
 <br>
-Outside work, I build private, offline-first Android apps,<br>
-and bring classic Symbian and Java phones back to life with new apps at <a href="https://github.com/RetroSym"><img src="https://github.com/RetroSym.png?size=40" width="20" height="20" align="absmiddle" alt=""></a> [RetroSym](https://github.com/RetroSym), downloadable from [RetroArchive](https://retrosym.github.io/RetroArchive/).
+Outside work, I build private, offline-first Android apps.
+
+<br>
+
+I bring classic Symbian phones back to life: <a href="https://github.com/RetroSym"><img src="https://github.com/RetroSym.png?size=40" width="20" height="20" align="absmiddle" alt=""></a> [RetroSym](https://github.com/RetroSym) · [RetroArchive](https://retrosym.github.io/RetroArchive/)<br>
+<sub>Nokia 808 · N79 · N82</sub>
 
 <br>
 
