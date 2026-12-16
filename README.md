@@ -78,7 +78,7 @@ A retro-styled catalogue of Symbian apps, games, SDKs and install guides, with a
 <td width="33%" valign="top">
 
 ### [AppDrop](https://appdrop-store.vercel.app)
-My own app store: it publishes my Android APKs and web apps in one installable web app, with update checks.
+An app store for publishing Android APKs and web apps, with update checks.
 
 </td>
 </tr>
