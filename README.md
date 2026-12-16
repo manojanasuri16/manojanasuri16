@@ -84,7 +84,7 @@ AppDrop is my personal app store: a Next.js 16 and SQLite/Drizzle app that publi
 </tr>
 </table>
 
-<a href="https://retrosym.github.io/RetroArchive/"><img src="assets/retroarchive.svg" alt="RetroArchive: software for retro phones" width="100%"></a>
+<a href="https://github.com/RetroSym"><img src="assets/retrosym.svg" alt="RetroSym: native apps and tools for Symbian phones" width="100%"></a>
 
 <br>
 
